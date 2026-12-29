@@ -1,6 +1,6 @@
 <div align="center">
 
-🌌 Midnight Waves
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Google+Sans+Flex&weight=500&duration=1&pause=1000&color=271D9E&background=FFFFFF00&center=true&vCenter=true&width=435&lines=Midnight+Waves+" alt="Typing SVG" /></a>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&color=8BAAFF&center=true&vCenter=true&width=600&lines=Welcome+to+Midnight+Waves;Arch+Linux+%E2%9C%A6+Hyprland;Customize.+Explore.+Create." />
 
@@ -16,11 +16,13 @@
 
 </div>
 
-🌙 Overview
+#🌙 Overview
 
 Welcome to Midnight Waves — your gateway to an Arch Linux and Hyprland environment.
 
 Explore the configuration, customize your desktop, and create your own Linux experience.
+
+## SDDM :
 
 ⚠️ Important
 Before installing Hyprland using this script, install a backup tool such as snapper or timeshift and back up your system.
